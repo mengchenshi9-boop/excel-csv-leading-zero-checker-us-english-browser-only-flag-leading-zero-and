@@ -7,33 +7,33 @@
   "sections": [
     {
       "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract). No personal data beyond what is listed here is collected. Usage is measured only after you explicitly opt in through this site's consent control; until then no measurement data is sent, and you can withdraw consent at any time."
+      "title": "What the checker processes",
+      "body": "Your browser reads your CSV, pasted text and header setting to identify digit patterns. The scanner does not upload your file or send matching values to the owner. The contact form is separate: it sends your message and any name or email you provide so the owner can investigate and reply."
     },
     {
       "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings). No other party receives it."
+      "title": "Hosting and measurement",
+      "body": "Cloudflare serves the pages and provides storage for contact messages and site events. With your permission, the site can measure visits, successful checks and errors to understand where people need help. The scanner works without optional analytics."
     },
     {
       "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it. When that period ends, the data is deleted."
+      "title": "How long data stays",
+      "body": "Close the tab to clear the working copy and scan results. Contact messages and reply details stay in the owner’s inbox until deleted. The site limits form submissions using a hashed network address in ten-minute windows. A later submission clears expired windows. Stored usage events remain until deleted."
     },
     {
       "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+      "title": "Access or delete information",
+      "body": "[Contact the owner](/contact/) to ask about access, correction, deletion or other privacy rights that apply where you live. Include the date of your message and the reply address you used, not the records from your CSV."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Who runs this site",
+      "body": "This independent checker is not affiliated with, endorsed by or operated by Microsoft. Excel is a Microsoft trademark."
     },
     {
       "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "title": "Files on a shared device",
+      "body": "Anyone looking at your screen can see full matching values. A downloaded checklist gives column instructions without the matching cell values. Remove it from your downloads folder if the column names are sensitive. Clearing cookies does not remove saved files."
     }
   ],
   "schema": {

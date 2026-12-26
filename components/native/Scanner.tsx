@@ -37,12 +37,13 @@ export function Scanner({u}:{u:UiStrings}){
  {!file&&<label className='csv'>{u.paste}<textarea rows={3} data-tool-input='csv' value={csv} spellCheck={false} onChange={e=>change({...input,csv:e.target.value})}/></label>}
  <div className='options'><details><summary>{u.settings}</summary><label><input type='checkbox' data-tool-input='header' checked={header} onChange={()=>change({...input,header:!header})}/> {u.header}</label></details>
  {ready&&<button className='quiet' onClick={()=>{change(initial);save(null)}}>{u.clear}</button>}
- {previous?<button className='quiet' onClick={()=>{change(previous);save(null)}}>{u.undo}</button>:<button data-shipsite-sample className='quiet' disabled={busy} onClick={()=>{save(input);const next={...initial,csv:sample};change(next);scan(next)}}>{u.sample}</button>}</div>
+ {previous?<button className='quiet' onClick={()=>{change(previous);save(null)}}>{u.undo}</button>:<button data-shipsite-example data-shipsite-sample className='quiet' disabled={busy} onClick={()=>{save(input);const next={...initial,csv:sample};change(next);scan(next)}}>{u.sample}</button>}</div>
  {error&&<p data-tool-error role="alert">{error}</p>}
  <PrimaryAction data-jtbd-action="scan" data-tool-primary aria-disabled={!ready||busy} onClick={()=>scan()}>{busy?u.working:ready?u.scan:u.missing}</PrimaryAction>
  {busy&&<progress aria-label={u.working} max={100} value={progress}/>}
  {!result&&<small>{u.local}</small>}
  {result&&<section data-tool-output='matches' className='report'>
+ {previous&&<p data-shipsite-example-credit>{u.sampleCredit}</p>}
  <h2 role='status'>{n?`${n} ${n===1?u.match:u.matches}`:u.none}</h2>
  <p>{result.records} {u.rows}, {result.columns} {u.cols}</p>
  {!!n&&<><div className='options'><button className='ss-secondary' onClick={download}>{u.download}</button><button className='quiet' onClick={async()=>{try{await navigator.clipboard.writeText(checklist);tell(u.copied)}catch{tell(u.failed)}}}>{u.copy}</button></div>

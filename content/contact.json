@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "result",
-      "title": "Unexpected result",
-      "body": "Include a made-up CSV line, the header setting and the flag you expected versus what appeared. Leave out real customer details and tracking IDs; the owner can’t reconstruct missing shipment records."
+      "title": "Report a missed flag",
+      "body": "Give a made-up row such as Boston,02108. Say whether you treated the first row as headers, what you expected and what appeared. Leave out customer records and real tracking numbers."
     },
     {
       "id": "suggestion",
-      "title": "Missing feature",
-      "body": "Describe the step you still do by hand after a [CSV check](/) and what you’d like the checklist to include."
+      "title": "Suggest a change",
+      "body": "Which step do you still do by hand after a [CSV check](/)? Describe what you need in the checklist before importing into Excel."
     },
     {
       "id": "privacy",
-      "title": "Privacy or deletion",
-      "body": "Identify the message by its approximate date and say what you want changed or deleted. See [file privacy](/privacy/) for what stays on your device."
+      "title": "Change or delete a message",
+      "body": "Include the approximate date you sent it and the change you want. The [privacy policy](/privacy/) explains why the owner can’t recover your CSV."
     }
   ],
   "schema": {

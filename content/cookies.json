@@ -7,13 +7,13 @@
   "sections": [
     {
       "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. Usage is measured only after you explicitly opt in through this site's consent control; until then no measurement data is sent, and you can withdraw consent at any time."
+      "title": "Cookies and site data",
+      "body": "The checker needs no cookies to read your CSV. Optional measurement requires your permission. You can clear stored preferences in your browser’s privacy settings by finding this site under cookies and site data. That does not delete your original CSV or a checklist you downloaded. On a shared device, close the checker tab and remove any downloads separately."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Independent checker",
+      "body": "Microsoft does not operate, sponsor or endorse this site. Excel is a Microsoft trademark. For questions about site data, [contact the owner](/contact/)."
     }
   ],
   "schema": {

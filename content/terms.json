@@ -7,48 +7,48 @@
   "sections": [
     {
       "id": "acceptable-use",
-      "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "title": "Acceptable use",
+      "body": "Use the checker lawfully and only with files you have permission to process. Respect other people’s privacy and intellectual property. Do not disrupt the service, bypass access controls or use the contact form for spam."
     },
     {
       "id": "warranty-boundary",
-      "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "title": "What a flag means",
+      "body": "A flag identifies a digit pattern, not a confirmed import error. The checker cannot recover digits already lost. The service is provided as is, without warranties of accuracy, availability or fitness for a particular purpose, to the extent allowed by law."
     },
     {
       "id": "liability",
-      "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+      "title": "Limits of liability",
+      "body": "Keep an original copy and compare imported identifiers against it before relying on a spreadsheet. To the extent permitted by law, the operator is not liable for indirect or consequential losses, including lost data or profits. Nothing here excludes liability that the law does not allow us to exclude."
     },
     {
       "id": "termination",
-      "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
+      "title": "Suspension of access",
+      "body": "The operator may suspend or terminate access for misuse, violations of these terms or risks to the security or availability of the service."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Independent service",
+      "body": "Microsoft does not operate, sponsor or endorse this checker. Excel is a Microsoft trademark."
     },
     {
       "id": "terms",
-      "title": "Terms",
-      "body": "By using Excel CSV Leading Zero Checker (US English). Browser-Only. Flag Leading Zero And you agree to these terms. If you do not agree, please stop using the site. The site is free to use and needs no account; you can stop using it at any time without telling anyone."
+      "title": "Using the checker",
+      "body": "By using this service you agree to these terms. If you disagree, stop using it. [Contact the owner](/contact/) with questions about these conditions."
     },
     {
       "id": "your-content",
-      "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
+      "title": "Your content",
+      "body": "You retain your rights to your files and text. You authorize processing only as needed to provide the service you request. Avoid sending real shipment records or customer details in a support message."
     },
     {
       "id": "intellectual-property",
-      "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of Excel CSV Leading Zero Checker (US English). Browser-Only. Flag Leading Zero And or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
+      "title": "Site materials",
+      "body": "The operator and its licensors retain their rights to the site’s design, code and written materials. You may use the checklist you generate for your own import workflow."
     },
     {
       "id": "changes-to-these-terms",
-      "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "title": "Changes to these terms",
+      "body": "The operator will publish revisions on this page before they take effect. Review the current terms when you return. Continuing to use the service after changes take effect means you accept the revised terms, subject to applicable law."
     }
   ],
   "schema": {
