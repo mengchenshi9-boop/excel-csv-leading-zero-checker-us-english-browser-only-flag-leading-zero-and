@@ -6,425 +6,235 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Free Excel CSV Leading Zero Checker | Check Long IDs Before Import",
-    "description": "Use the free Excel CSV Leading Zero Checker to find at-risk IDs in your browser. Review full values and download a checklist of columns to import as Text.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "CSV checker",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "47e90d6067786579b7af40eaf5b42568edfce8ce88ff4547d05bf77e7eecec09",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:29c92230668e74045cfe49b67526c9f208d5689cb37f26cf7b7e1f1cde8021ea",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "File Privacy | CSV Checker Privacy and Analytics",
-    "description": "See what stays in your browser, how to clear your check and what optional analytics measure.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "File privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "75011b145e386e3f1cc62d3851216e835bb28a4a6b3174118d639706fb15e492",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:7c95e0f32d05c0a8922ac4fa6120ad10f898d9387e31fb74eaf42ff82aa7a618",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact the CSV Checker Owner",
-    "description": "Report an unexpected match, suggest a change or send a privacy request without sharing your shipment data.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact the CSV Checker Owner",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0080ec0ffb7301c68108cf3e03931b4da24ee3cce1e16a92c00db5eb9c077659",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:35c6dbb6ab42a686286d503f6c56cfa3abfdcba43cc638814fa6d96c877fe247",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use for CSV Checks Before Excel Import",
-    "description": "What a CSV flag means, what to verify before relying on an Excel import, and how to report an unexpected result without sharing private records.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms of Use for CSV Checks Before Excel Import",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "73afc2473bac062b865f8e52b6791a3483479dce6aae00b46c56def3f7ce718c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:71e4177a05c72640c1d0c647fbd6e2940e39cffb4b3128bf09d4b3905adcb2ee",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookies and Site Data During a CSV Check",
-    "description": "See how browser cookies differ from your local CSV and how to manage site data and downloaded checklists on a shared device.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies and Site Data During a CSV Check",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "77248ae05faf1398221bb696893df772d60653315e3def96baccb1039bed80b1",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:6a799dc01a973337ba6750d18f90ee486a74e0d1298aa74ee7eb8e53d33680c0",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-26"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Free Excel CSV Leading Zero Checker | Check Long IDs Before Import",
+      "description": "Use the free Excel CSV Leading Zero Checker to find at-risk IDs in your browser. Review full values and download a checklist of columns to import as Text.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "CSV checker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "47e90d6067786579b7af40eaf5b42568edfce8ce88ff4547d05bf77e7eecec09",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:29c92230668e74045cfe49b67526c9f208d5689cb37f26cf7b7e1f1cde8021ea",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "File Privacy | CSV Checker Privacy and Analytics",
+      "description": "See what stays in your browser, how to clear your check and what optional analytics measure.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "File privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "75011b145e386e3f1cc62d3851216e835bb28a4a6b3174118d639706fb15e492",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7c95e0f32d05c0a8922ac4fa6120ad10f898d9387e31fb74eaf42ff82aa7a618",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact the CSV Checker Owner",
+      "description": "Report an unexpected match, suggest a change or send a privacy request without sharing your shipment data.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact the CSV Checker Owner",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0080ec0ffb7301c68108cf3e03931b4da24ee3cce1e16a92c00db5eb9c077659",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:35c6dbb6ab42a686286d503f6c56cfa3abfdcba43cc638814fa6d96c877fe247",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use for CSV Checks Before Excel Import",
+      "description": "What a CSV flag means, what to verify before relying on an Excel import, and how to report an unexpected result without sharing private records.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use for CSV Checks Before Excel Import",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "73afc2473bac062b865f8e52b6791a3483479dce6aae00b46c56def3f7ce718c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:71e4177a05c72640c1d0c647fbd6e2940e39cffb4b3128bf09d4b3905adcb2ee",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies and Site Data During a CSV Check",
+      "description": "See how browser cookies differ from your local CSV and how to manage site data and downloaded checklists on a shared device.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies and Site Data During a CSV Check",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "77248ae05faf1398221bb696893df772d60653315e3def96baccb1039bed80b1",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:6a799dc01a973337ba6750d18f90ee486a74e0d1298aa74ee7eb8e53d33680c0",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-26"
+    }
+  ],
   "nav": [
-  {
-    "label": "CSV checker",
-    "href": "/"
-  },
-  {
-    "label": "Contact the CSV Checker",
-    "href": "/contact/"
-  }
-],
+    {
+      "label": "CSV checker",
+      "href": "/"
+    },
+    {
+      "label": "Contact the CSV Checker",
+      "href": "/contact/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#c4e5ff",
-  "surface": "#ffffff",
-  "text": "#092443",
-  "accent": "#0055c8",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "navigationModel": "",
-  "radiusFamily": "",
-  "buttonGeometry": "",
-  "surfaceTreatment": "",
-  "backgroundTexture": "",
-  "dataDisplay": "",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    ""
-  ],
-  "typeScale": 1.28,
-  "headingWeight": 800,
-  "headingCase": "none",
-  "contentMeasure": 74,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#c4e5ff",
     "surface": "#ffffff",
     "text": "#092443",
     "accent": "#0055c8",
-    "secondary": "#003d91",
-    "gradient": {
-      "angle": 180,
-      "from": "#acd4f8",
-      "to": "#89baef"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "navigationModel": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      ""
+    ],
+    "typeScale": 1.28,
+    "headingWeight": 800,
+    "headingCase": "none",
+    "contentMeasure": 74,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#c4e5ff",
+      "surface": "#ffffff",
+      "text": "#092443",
+      "accent": "#0055c8",
+      "secondary": "#003d91",
+      "gradient": {
+        "angle": 180,
+        "from": "#acd4f8",
+        "to": "#89baef"
+      },
+      "font": "'Public Sans', sans-serif",
+      "headingFont": "'Albert Sans', sans-serif"
     },
-    "font": "'Public Sans', sans-serif",
-    "headingFont": "'Albert Sans', sans-serif"
-  },
-  "variantDefaults": {
-    "primary": "",
-    "secondary": "",
-    "notready": "",
-    "uploadArea": "",
-    "input": "",
-    "select": "",
-    "slider": "",
-    "tool": "",
-    "actions": "",
-    "footer": ""
-  },
-  "aestheticDirection": "",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "primary": "",
+      "secondary": "",
+      "notready": "",
+      "uploadArea": "",
+      "input": "",
+      "select": "",
+      "slider": "",
+      "tool": "",
+      "actions": "",
+      "footer": ""
     },
-    "textureOpacity": 0
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Four matches need just two instructions.",
+      "lede": "Check full shipment IDs and download the columns to import as Text without sharing their values."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Four matches need just two instructions.",
-    "lede": "Check full shipment IDs and download the columns to import as Text without sharing their values."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "hero"
-          },
-          {
-            "type": "tool",
-            "variant": "整面投递区转双窗，蓝色列签引出每列唯一指令",
-            "capability": "scan"
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "source": "rules"
-      },
-      {
-        "type": "steps",
-        "source": "example"
-      },
-      {
-        "type": "cards",
-        "source": "positions"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "source": "handoff",
-            "span": 8
-          },
-          {
-            "type": "media",
-            "source": "handoff",
-            "span": 4
-          }
-        ]
-      },
-      {
-        "type": "steps",
-        "source": "import"
-      },
-      {
-        "type": "steps",
-        "source": "verify"
-      },
-      {
-        "type": "faq"
-      },
-      {
-        "type": "actions",
-        "source": "again"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "含真实联系表单及发送状态"
-        },
-        {
-          "type": "actions",
-          "variant": "联系表单提交"
-        },
-        {
-          "type": "prose",
-          "source": "result"
-        },
-        {
-          "type": "prose",
-          "source": "suggestion"
-        },
-        {
-          "type": "prose",
-          "source": "privacy"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "limits"
-        },
-        {
-          "type": "prose",
-          "source": "responsibility"
-        },
-        {
-          "type": "prose",
-          "source": "report"
-        },
-        {
-          "type": "prose",
-          "source": "owner"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "clear"
-        },
-        {
-          "type": "prose",
-          "source": "analytics"
-        },
-        {
-          "type": "prose",
-          "source": "rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "settings"
-        },
-        {
-          "type": "prose",
-          "source": "downloads"
-        },
-        {
-          "type": "prose",
-          "source": "questions"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -491,204 +301,407 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "含真实联系表单及发送状态"
+          },
+          {
+            "type": "actions",
+            "variant": "联系表单提交"
+          },
+          {
+            "type": "prose",
+            "source": "result"
+          },
+          {
+            "type": "prose",
+            "source": "suggestion"
+          },
+          {
+            "type": "prose",
+            "source": "privacy"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "prose",
+            "source": "responsibility"
+          },
+          {
+            "type": "prose",
+            "source": "report"
+          },
+          {
+            "type": "prose",
+            "source": "owner"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "clear"
+          },
+          {
+            "type": "prose",
+            "source": "analytics"
+          },
+          {
+            "type": "prose",
+            "source": "rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "settings"
+          },
+          {
+            "type": "prose",
+            "source": "downloads"
+          },
+          {
+            "type": "prose",
+            "source": "questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "hero"
+              },
+              {
+                "type": "tool",
+                "variant": "整面投递区转双窗，蓝色列签引出每列唯一指令",
+                "capability": "scan"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "source": "rules"
+          },
+          {
+            "type": "steps",
+            "source": "example"
+          },
+          {
+            "type": "cards",
+            "source": "positions"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "handoff",
+                "span": 8
+              },
+              {
+                "type": "media",
+                "source": "handoff",
+                "span": 4
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "source": "import"
+          },
+          {
+            "type": "steps",
+            "source": "verify"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "again"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "scan",
-    "title": "Excel CSV Leading Zero Checker",
-    "jtbd": "Scan a local or pasted UTF-8 CSV for ASCII digit fields starting with zero (2+ digits) or containing 16+ digits, show full matches by record and column, and export a value-free text import checklist per flagged column.",
-    "inputs": [
-      {
-        "id": "file",
-        "kind": "file",
-        "label": "Choose CSV",
-        "required": true,
-        "typical": {
+    {
+      "id": "scan",
+      "title": "Excel CSV Leading Zero Checker",
+      "jtbd": "Scan a local or pasted UTF-8 CSV for ASCII digit fields starting with zero (2+ digits) or containing 16+ digits, show full matches by record and column, and export a value-free text import checklist per flagged column.",
+      "inputs": [
+        {
+          "id": "file",
+          "kind": "file",
+          "label": "Choose CSV",
+          "required": true,
+          "typical": {
+            "kind": "text",
+            "profile": "UTF-8 CSV, 500 shipment records, 40 KB"
+          }
+        },
+        {
+          "id": "csv",
           "kind": "text",
-          "profile": "UTF-8 CSV, 500 shipment records, 40 KB"
-        }
-      },
-      {
-        "id": "csv",
-        "kind": "text",
-        "label": "Paste CSV",
-        "multiline": true,
-        "typical": {
-          "kind": "text",
-          "profile": "20 shipment rows pasted as UTF-8 CSV, 1 KB"
-        }
-      },
-      {
-        "id": "header",
-        "kind": "select",
-        "label": "First record is a header",
-        "options": [
-          {
-            "value": "yes",
-            "label": "Yes"
-          },
-          {
-            "value": "no",
-            "label": "No"
+          "label": "Paste CSV",
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "20 shipment rows pasted as UTF-8 CSV, 1 KB"
           }
-        ]
-      }
+        },
+        {
+          "id": "header",
+          "kind": "select",
+          "label": "First record is a header",
+          "options": [
+            {
+              "value": "yes",
+              "label": "Yes"
+            },
+            {
+              "value": "no",
+              "label": "No"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Matches",
+        "description": "一基记录列号、完整字符串、双原因、列合计与 text-columns.txt 下载；表头二态用默认选中复选框。"
+      },
+      "acceptance": [
+        {
+          "id": "shipment",
+          "given": {
+            "csv": "Depot,ZIP,Tracking\nEast,02108,1234567890123456\nWest,02108,1234567890123457"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "4 matching cells"
+            },
+            {
+              "kind": "contains",
+              "value": "1234567890123457"
+            },
+            {
+              "kind": "contains",
+              "value": "Column 2"
+            },
+            {
+              "kind": "contains",
+              "value": "Record 3"
+            },
+            {
+              "kind": "contains",
+              "value": "02108"
+            }
+          ]
+        },
+        {
+          "id": "file-check",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "02108"
+            },
+            {
+              "kind": "contains",
+              "value": "Leading zero"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "zip.csv",
+              "mimeType": "text/csv",
+              "base64": "WklQCjAyMTA4Cg=="
+            }
+          }
+        },
+        {
+          "id": "both",
+          "given": {
+            "csv": "id\n0000000000000000\n0\n 012"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1 matching cell"
+            },
+            {
+              "kind": "contains",
+              "value": "16+ digits"
+            },
+            {
+              "kind": "contains",
+              "value": "Leading zero"
+            }
+          ]
+        },
+        {
+          "id": "export",
+          "given": {
+            "csv": "id\n001\n003"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Column 1"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "download",
+              "target": "Download import checklist (.txt)",
+              "type": "txt"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "本机线程处理，关闭标签清除工作副本。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Scan a local or pasted UTF-8 CSV for ASCII digit fields starting with zero (2+ digits) or containing 16+ digits, show full matches by record and column, and export a value-free text import checklist per flagged column."
     ],
-    "output": {
-      "label": "Matches",
-      "description": "一基记录列号、完整字符串、双原因、列合计与 text-columns.txt 下载；表头二态用默认选中复选框。"
-    },
-    "acceptance": [
-      {
-        "id": "shipment",
-        "given": {
-          "csv": "Depot,ZIP,Tracking\nEast,02108,1234567890123456\nWest,02108,1234567890123457"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "4 matching cells"
-          },
-          {
-            "kind": "contains",
-            "value": "1234567890123457"
-          },
-          {
-            "kind": "contains",
-            "value": "Column 2"
-          },
-          {
-            "kind": "contains",
-            "value": "Record 3"
-          },
-          {
-            "kind": "contains",
-            "value": "02108"
-          }
-        ]
-      },
-      {
-        "id": "file-check",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "02108"
-          },
-          {
-            "kind": "contains",
-            "value": "Leading zero"
-          }
-        ],
-        "files": {
-          "file": {
-            "name": "zip.csv",
-            "mimeType": "text/csv",
-            "base64": "WklQCjAyMTA4Cg=="
-          }
-        }
-      },
-      {
-        "id": "both",
-        "given": {
-          "csv": "id\n0000000000000000\n0\n 012"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "1 matching cell"
-          },
-          {
-            "kind": "contains",
-            "value": "16+ digits"
-          },
-          {
-            "kind": "contains",
-            "value": "Leading zero"
-          }
-        ]
-      },
-      {
-        "id": "export",
-        "given": {
-          "csv": "id\n001\n003"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Column 1"
-          }
-        ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "download",
-            "target": "Download import checklist (.txt)",
-            "type": "txt"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "本机线程处理，关闭标签清除工作副本。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Scan a local or pasted UTF-8 CSV for ASCII digit fields starting with zero (2+ digits) or containing 16+ digits, show full matches by record and column, and export a value-free text import checklist per flagged column."],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"session","requiresConsent":true},
+  "runtimePrivacy": {
+    "analytics": "session",
+    "requiresConsent": true
+  },
   "demandSelectionHash": "4aceac3c0158ab61fc2b1a6d201746fd18cfb946df46305282f632df6422f70c",
   "assetPlan": [],
   "recipeCss": ":root{--background:#C4E5FF;--surface:#FFFFFF;--surface-alt:#EAF5FF;--text:#092443;--accent:#0055C8;--on-accent:#FFFFFF;--line:#52718E;--radius:6px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif;line-height:1.6;font-variant-numeric:tabular-nums}h1,h2,h3{font-family:'Albert Sans',sans-serif;font-weight:800;letter-spacing:-.035em;text-wrap:balance}.ss-tool{background:white;border-radius:12px}.ss-drop{background:var(--surface-alt);border:2px dashed var(--accent)}textarea,select{border:2px solid var(--line);border-radius:6px}a,summary,.ss-secondary{color:#003D91;text-decoration:underline}.ss-primary{background:var(--accent);color:white;border-radius:6px}button:hover{background:#003D91;color:white}button:active{background:#092443;transform:translateY(2px)}:focus-visible{outline:3px solid #092443;outline-offset:3px}button:disabled,[aria-disabled=true]{opacity:.55}input{accent-color:var(--accent)}.ss-drop:hover,.ss-drop.drag-over{background:#C4E5FF}textarea:hover,select:hover{border-color:var(--accent)}a:hover,summary:hover{color:#0055C8}.ss-section{background:white}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "scan"
+    "executableCapabilityIds": [
+      "scan"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Checker",
-    "links": [
-      {
-        "label": "CSV checker",
-        "href": "/"
-      },
-      {
-        "label": "Contact the site owner",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Site data",
-    "links": [
-      {
-        "label": "File privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
-    ]
-  }
-],
+    {
+      "title": "Checker",
+      "links": [
+        {
+          "label": "CSV checker",
+          "href": "/"
+        },
+        {
+          "label": "Contact the site owner",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Site data",
+      "links": [
+        {
+          "label": "File privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
   "footerNote": "This independent CSV checker is not affiliated with Microsoft."
 }
