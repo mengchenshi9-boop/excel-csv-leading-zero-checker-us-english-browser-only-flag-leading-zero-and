@@ -1,0 +1,16 @@
+{
+  "name": "Excel CSV Leading Zero Checker (US English). Browser-Only. Flag Leading Zero And",
+  "short_name": "Excel CSV Leading Zero C",
+  "description": "Check a CSV for leading zeros and long IDs in your browser. Review full matches and download a column checklist without source values.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#c4e5ff",
+  "theme_color": "#c4e5ff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

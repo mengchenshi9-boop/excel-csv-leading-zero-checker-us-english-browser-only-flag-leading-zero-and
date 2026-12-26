@@ -1,0 +1,206 @@
+{
+  "title": "Free Excel CSV Leading Zero Checker | Check Long IDs Before Import",
+  "description": "Use the free Excel CSV Leading Zero Checker to find at-risk IDs in your browser. Review full values and download a checklist of columns to import as Text.",
+  "h1": "Excel CSV Leading Zero Checker",
+  "heroText": "Use this free Excel CSV leading zero checker before opening a shipment file. Choose a local UTF-8 CSV or paste its contents to find postal codes and long IDs that Excel might change. The check runs in your browser without an account. [How files are handled](/privacy/)",
+  "ctas": [
+    {
+      "label": "Choose CSV",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Try a sample CSV",
+      "href": "/#example",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "rules",
+      "title": "What gets flagged",
+      "body": "The checker reads each field as text. A flag means the characters fit a pattern, not that Excel has already changed them.",
+      "items": [
+        {
+          "title": "Leading zeros",
+          "body": "A field must start with 0 and contain at least two digits. A single 0 stays out of the results, but 00 qualifies even though both represent the same quantity."
+        },
+        {
+          "title": "16 or more digits",
+          "body": "Count every digit, including zeros at the front. This is a length test, so a string of sixteen zeros qualifies even though it has no significant digits."
+        },
+        {
+          "title": "Digits only",
+          "body": "Only ASCII digits 0 through 9 count. Spaces stay in place, so even a trailing space rules out a match. A plus sign, decimal point or hyphen also breaks the pattern."
+        },
+        {
+          "title": "Overlapping reasons",
+          "body": "A cell that meets both rules counts once toward its column total. The column summary lists every reason found anywhere in that column, even when different records triggered each reason."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Example: two shipping labels",
+      "body": "Try these three lines as a small shipment export. The two packages go to the same ZIP code, but their tracking IDs differ by just one digit.",
+      "steps": [
+        {
+          "title": "Start with a header",
+          "body": "Use Depot,ZIP,Tracking as the first line. Keep the fields in this order so you can follow the two packages through the results."
+        },
+        {
+          "title": "Add the first package",
+          "body": "On the next line enter East,02108,1234567890123456. Record 2 should have a leading zero flag in column 2 and a length flag in column 3."
+        },
+        {
+          "title": "Change the last digit",
+          "body": "Finish with West,02108,1234567890123457. Expect four matching cells in all. Compare the full tracking values for records 2 and 3: the first fifteen digits alone cannot tell you which package went west."
+        }
+      ]
+    },
+    {
+      "id": "positions",
+      "title": "Find the source cell",
+      "body": "Use the record number and column number together. These positions refer to the source before anyone sorts the shipments or moves a column.",
+      "items": [
+        {
+          "title": "Header row",
+          "body": "The first record counts as record 1 but is skipped by default. If it contains data, check the file again without a header so the first shipment is included."
+        },
+        {
+          "title": "Blank or duplicate headings",
+          "body": "Count columns from 1 on the left, including empty fields. In a file headed Code,,Code the second Code is column 3, even if the middle field is empty throughout."
+        },
+        {
+          "title": "Quoted commas",
+          "body": "In the record \"Portland, ME\",04101 the city and state occupy one field. The ZIP code belongs to column 2. Double quotes around the ZIP itself would also leave its digits intact for inspection."
+        },
+        {
+          "title": "Multiline addresses",
+          "body": "A line break inside a quoted delivery address stays within the record. After that address, the line numbers in a text editor can run ahead of the record numbers in your results."
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "Share the column checklist",
+      "body": "Download text-columns.txt for the person importing the original CSV. The text-column checklist gives one instruction per flagged column, even if thousands of records repeat the same code.",
+      "items": [
+        {
+          "title": "What travels",
+          "body": "Each entry gives the position, the reasons and a conditional instruction: import as Text if this is an identifier. The download leaves out filenames, headers, record numbers and source values."
+        },
+        {
+          "title": "Which export to use",
+          "body": "Confirm the export version with your coworker separately. If a supplier adds a route column before the tracking ID, the old instruction points to the wrong place. Check the new export again."
+        },
+        {
+          "title": "Which fields to keep numeric",
+          "body": "Ask what the recipient will do with the field. A carton code like 004 must match a label exactly. A carton count written the same way may need to go into a sum."
+        }
+      ]
+    },
+    {
+      "id": "import",
+      "title": "Import with Power Query",
+      "body": "Excel may drop initial zeros or limit numbers to 15 digits of precision during conversion. [Microsoft Support](https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers) explains why an identifier needs different treatment from a quantity.",
+      "steps": [
+        {
+          "title": "Start from Excel",
+          "body": "In desktop Excel, look under Data for Get Data and choose Text/CSV. Select the file you checked. Confirm that the preview uses a comma delimiter and that accented names look right with UTF-8 selected."
+        },
+        {
+          "title": "Prevent early conversion",
+          "body": "Where available, turn off automatic type detection so columns start as Text. Choose Transform Data rather than loading immediately. The [Text/CSV connector guide](https://learn.microsoft.com/en-us/power-query/connectors/text-csv) describes these options, which can vary by version."
+        },
+        {
+          "title": "Check the applied steps",
+          "body": "Look for a Changed Type step. If it already converted an ID to a number, go back to the step before that conversion and replace the incorrect type assignment. Adding Text afterward can leave you with a shortened ID stored as text."
+        },
+        {
+          "title": "Confirm each type",
+          "body": "Use the icon to the left of each heading to check the column type. Keep identifiers as Text and assign appropriate types to quantities before loading. See [Microsoft’s guide to Power Query data types](https://learn.microsoft.com/en-us/power-query/data-types) for the menu alternatives."
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "Verify the imported IDs",
+      "body": "Check a match near the end of the file as well as one near the start. An early preview might contain only short numbers even when a later shipment has a long code.",
+      "steps": [
+        {
+          "title": "Match the shipment first",
+          "body": "Use a separate reference such as a dispatch number to locate the same shipment in both places. If the rows were reordered, comparing two cells at the same position could give a false mismatch."
+        },
+        {
+          "title": "Compare the characters",
+          "body": "Compare the imported value with the complete match, starting with the number of characters. Then read the digits in groups from right to left to catch a changed suffix before using the IDs for a lookup."
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Ready for your export?",
+      "body": "[Check a CSV](/#tool)"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I restore zeros after saving over the CSV?",
+      "answer": "No. A saved value of 123 could have started as 123, 0123 or 00123. Ask the sender for a fresh export or consult the source system before adding any padding."
+    },
+    {
+      "question": "Does no match mean the file is safe to open?",
+      "answer": "No. Dates, mixed letter and number codes, and values already written in scientific notation need separate review. Check the sender’s field definitions for anything that must retain its exact spelling."
+    },
+    {
+      "question": "Why did the check stop without results?",
+      "answer": "Check for an unclosed quote, a blank line between records or a row with an extra field. For a tab or semicolon export, request a comma-separated copy rather than replacing punctuation inside addresses. If a small example still fails, [report the parsing problem](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Excel CSV Leading Zero Checker (US English). Browser-Only. Flag Leading Zero And",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I restore zeros after saving over the CSV?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Ask the sender for a fresh export or consult the source system before adding any padding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does no match mean the file is safe to open?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Dates, mixed letter and number codes, and values already written in scientific notation need separate review."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did the check stop without results?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check for an unclosed quote, a blank line between records or a row with an extra field."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

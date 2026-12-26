@@ -1,0 +1,29 @@
+{
+  "title": "Contact the CSV Checker Owner",
+  "description": "Report an unexpected match, suggest a change or send a privacy request without sharing your shipment data.",
+  "h1": "Contact the site owner",
+  "heroText": "Use this form to write to the owner of this independent site. Include a reply address if you need an answer. There’s no fixed response time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "result",
+      "title": "Unexpected result",
+      "body": "Include a made-up CSV line, the header setting and the flag you expected versus what appeared. Leave out real customer details and tracking IDs; the owner can’t reconstruct missing shipment records."
+    },
+    {
+      "id": "suggestion",
+      "title": "Missing feature",
+      "body": "Describe the step you still do by hand after a [CSV check](/) and what you’d like the checklist to include."
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy or deletion",
+      "body": "Identify the message by its approximate date and say what you want changed or deleted. See [file privacy](/privacy/) for what stays on your device."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact the site owner"
+  }
+}

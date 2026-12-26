@@ -1,0 +1,35 @@
+{
+  "title": "Terms of Use for CSV Checks Before Excel Import",
+  "description": "What a CSV flag means, what to verify before relying on an Excel import, and how to report an unexpected result without sharing private records.",
+  "h1": "Terms of Use",
+  "heroText": "Only [check long IDs before import](/) in files you have permission to process. The results show full matching values, so keep them out of screen shares unless everyone present may see them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "limits",
+      "title": "What flags mean",
+      "body": "A flag identifies a digit pattern, not a confirmed import error. A field already written in scientific notation, such as 1.23E+16, falls outside the digits-only check."
+    },
+    {
+      "id": "responsibility",
+      "title": "Your import decisions",
+      "body": "You decide which columns to treat as text. Before using the workbook for orders or payments, compare its identifiers with the original CSV and check any discrepancies against the source system."
+    },
+    {
+      "id": "report",
+      "title": "Report a mismatch",
+      "body": "Use the [contact form](/contact/) to send a made-up example with the record number and column number you expected. If quoted commas appear in the affected row, keep them in the example so the owner can check the field boundaries."
+    },
+    {
+      "id": "owner",
+      "title": "Who runs this site",
+      "body": "This is an independent site run by its owner. It is not affiliated with or endorsed by Microsoft."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "url": "https://site.example/terms/"
+  }
+}

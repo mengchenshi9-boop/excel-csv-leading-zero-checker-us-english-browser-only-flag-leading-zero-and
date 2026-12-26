@@ -1,0 +1,30 @@
+{
+  "title": "Cookies and Site Data During a CSV Check",
+  "description": "See how browser cookies differ from your local CSV and how to manage site data and downloaded checklists on a shared device.",
+  "h1": "Cookies and Site Data",
+  "heroText": "The CSV scan runs in your browser without uploading your file. Cookies are small pieces of information a browser can store for a website, separate from the CSV you select or paste.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "settings",
+      "title": "Review this site’s data",
+      "body": "In your browser’s privacy settings, find cookies and site data, then search for the address shown in this tab. You can remove this site’s entries without clearing data for every website you visit."
+    },
+    {
+      "id": "downloads",
+      "title": "Check your downloads",
+      "body": "Clearing cookies leaves downloaded files in place. The exported text-column checklist omits matching values, but if you’re using a shared computer, delete the saved checklist from your downloads folder when you finish."
+    },
+    {
+      "id": "questions",
+      "title": "Questions about analytics",
+      "body": "Read [file privacy and analytics](/privacy/) for details about page visits. To [ask about a cookie](/contact/), include its name and the page where you saw it, but leave out the cookie’s value and your CSV contents."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies and Site Data",
+    "url": "https://site.example/cookies/"
+  }
+}
