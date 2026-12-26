@@ -10,19 +10,40 @@ export function Scanner({u}:{u:UiStrings}){
  const [input,set]=useState(initial),[previous,save]=useState<typeof initial|null>(null),[result,show]=useState<Result|null>(null),[error,fail]=useState(''),[progress,work]=useState<number|null>(null),[over,drag]=useState(false),[page,go]=useState(0),[notice,tell]=useState('')
  const thread=useRef<Worker|null>(null),picker=useRef<HTMLInputElement>(null)
  const {csv,file,header}=input,ready=!!(csv||file),busy=progress!==null
- useEffect(()=>()=>thread.current?.terminate(),[])
- function change(next:typeof initial){thread.current?.terminate();work(null);show(null);set(next);fail('');go(0);tell('')}
- function choose(files:FileList|null){if(!files?.length)return;if(files.length!==1)return fail(u.multiple);change({file:files[0],csv:'',header})}
+ function cancel(){thread.current?.terminate();thread.current=null}
+ useEffect(()=>cancel,[])
+ function change(next:typeof initial){cancel();work(null);show(null);set(next);fail('');go(0);tell('')}
+ function choose(files:FileList|null){
+  if(!files?.length)return
+  const file=files[0]
+  if(files.length!==1||!file.name.toLowerCase().endsWith('.csv')){
+   change({...initial,header});save(null)
+   fail(files.length!==1?u.multiple:u.csvOnly)
+   return
+  }
+  save(null);change({file,csv:'',header})
+ }
  function scan(source=input){
- if(busy)return
- if(!source.file&&!source.csv){fail(u.empty);picker.current?.focus();return}
- show(null);work(0);fail('');tell('');go(0)
- function stop(message=''){thread.current?.terminate();work(null);fail(message)}
- try{const w=new Worker('/scan-worker.js');thread.current=w
- w.onerror=()=>stop(u.loader)
- w.onmessage=({data})=>{if(data.progress!==undefined)return work(data.progress);if(data.error)return stop(`${u.record} ${data.record}: ${u[data.error as keyof UiStrings]||u.unreadable}`);stop();show(data)}
- w.postMessage({source:source.file||new Blob([source.csv]),header:source.header})
- }catch{stop(u.loader)}
+  if(busy)return
+  if(!source.file&&!source.csv){picker.current?.focus();return}
+  work(0);fail('');tell('')
+  let w:Worker
+  try{w=new Worker('/scan-worker.js')}catch{work(null);fail(u.loader);return}
+  thread.current=w
+  function stop(message=''){
+   if(thread.current!==w)return
+   cancel();work(null);fail(message)
+  }
+  w.onerror=()=>stop(u.loader)
+  w.onmessageerror=()=>stop(u.unreadable)
+  w.onmessage=({data})=>{
+   if(thread.current!==w)return
+   if(data.progress!==undefined)return work(data.progress)
+   if(data.error)return stop(`${u.record} ${data.record}: ${u[data.error as keyof UiStrings]||u.unreadable}`)
+   stop();go(0);show(data)
+  }
+  try{w.postMessage({source:source.file||new Blob([source.csv]),header:source.header})}
+  catch{stop(u.unreadable)}
  }
  const reasons=(f:Flag)=>[(f.flags&1)&&u.leading,(f.flags&2)&&u.long].filter(Boolean).join('; ')
  const checklist=result?.totals.map(f=>`${u.column} ${f.col} — ${reasons(f)}. ${u.text}.`).join('\r\n')+'\r\n\r\n'+u.guide
@@ -31,7 +52,7 @@ export function Scanner({u}:{u:UiStrings}){
  return <div data-capability="scan" data-operation="tool-spec" data-state={error?"error":busy?"working":result?"success":"idle"} data-tool-state={error?"error":busy?"working":result?"success":"idle"} data-tool="scan" className={ready?'loaded':'empty'} data-shipsite-sample={previous?'true':undefined}>
  <ToolFrame state={error?'error':busy?'working':result?'success':'idle'}>
  <div onDragOver={e=>{e.preventDefault();drag(true)}} onDragLeave={()=>drag(false)} onDrop={e=>{e.preventDefault();drag(false);choose(e.dataTransfer.files)}}>
- <Dropzone over={over} choose={u.choose} file={<input ref={picker} type='file' accept='.csv,text/csv' data-tool-input='file' aria-label={u.choose} onChange={e=>{choose(e.target.files);e.target.value=''}}/>}>
+ <Dropzone over={over} choose={u.choose} file={<input ref={picker} type='file' accept='.csv' data-tool-input='file' aria-label={u.choose} onChange={e=>{choose(e.target.files);e.target.value=''}}/>}>
  {!ready&&<svg aria-hidden='true' width='44' height='44' viewBox='0 0 32 32' fill='none' stroke='currentColor' strokeWidth='2'><path d='M4 20v7h24v-7M16 22V4m-8 8 8-8 8 8'/></svg>}
  {!csv&&<strong>{file?.name||u.drop}</strong>}</Dropzone></div>
  {!file&&<label className='csv'>{u.paste}<textarea rows={3} data-tool-input='csv' value={csv} spellCheck={false} onChange={e=>change({...input,csv:e.target.value})}/></label>}

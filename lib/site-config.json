@@ -506,8 +506,8 @@
           "label": "Choose CSV",
           "required": true,
           "typical": {
-            "kind": "text",
-            "profile": "UTF-8 CSV, 500 shipment records, 40 KB"
+            "kind": "csv",
+            "profile": "Comma-separated UTF-8 .csv files only, 500 shipment records, 40 KB"
           }
         },
         {
@@ -516,7 +516,7 @@
           "label": "Paste CSV",
           "multiline": true,
           "typical": {
-            "kind": "text",
+            "kind": "csv",
             "profile": "20 shipment rows pasted as UTF-8 CSV, 1 KB"
           }
         },
