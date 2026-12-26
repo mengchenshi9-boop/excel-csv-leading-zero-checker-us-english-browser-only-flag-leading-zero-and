@@ -16,7 +16,7 @@ export function Scanner({u}:{u:UiStrings}){
  function scan(source=input){
  if(busy)return
  if(!source.file&&!source.csv){fail(u.empty);picker.current?.focus();return}
- work(0);fail('');tell('');go(0)
+ show(null);work(0);fail('');tell('');go(0)
  function stop(message=''){thread.current?.terminate();work(null);fail(message)}
  try{const w=new Worker('/scan-worker.js');thread.current=w
  w.onerror=()=>stop(u.loader)
@@ -39,7 +39,7 @@ export function Scanner({u}:{u:UiStrings}){
  {ready&&<button className='quiet' onClick={()=>{change(initial);save(null)}}>{u.clear}</button>}
  {previous?<button className='quiet' onClick={()=>{change(previous);save(null)}}>{u.undo}</button>:<button data-shipsite-example data-shipsite-sample className='quiet' disabled={busy} onClick={()=>{save(input);const next={...initial,csv:sample};change(next);scan(next)}}>{u.sample}</button>}</div>
  {error&&<p data-tool-error role="alert">{error}</p>}
- <PrimaryAction data-jtbd-action="scan" data-tool-primary aria-disabled={!ready||busy} onClick={()=>scan()}>{busy?u.working:ready?u.scan:u.missing}</PrimaryAction>
+ <PrimaryAction data-jtbd-action="scan" data-tool-primary aria-disabled={!ready||busy} onClick={()=>scan()}>{busy?u.working:ready&&error?u.retry:ready?u.scan:u.missing}</PrimaryAction>
  {busy&&<progress aria-label={u.working} max={100} value={progress}/>}
  {!result&&<small>{u.local}</small>}
  {result&&<section data-tool-output='matches' className='report'>
